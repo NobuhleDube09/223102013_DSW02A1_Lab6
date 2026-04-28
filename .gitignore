@@ -1,0 +1,14 @@
+# Node modules
+node_modules/
+package-lock.json
+
+# Results file (optional, can be ignored)
+accessresults.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/

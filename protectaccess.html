@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Registration Validation System</h2>
+        <form action="/protectaccess" method="post">
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="Full Name" required>
+            
+            <label>Password:</label>
+            <input type="password" name="pw" placeholder="Password (10+ chars, letters & numbers)" required>
+            
+            <label>ID Number:</label>
+            <input type="text" name="IDnumber" placeholder="12 digits, optional dashes" required>
+            
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+</body>
+</html>
